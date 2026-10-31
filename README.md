@@ -1,19 +1,23 @@
-# 👋 Hey there, I'm Vishnu Vardhan!
+# 👋 Hey there, I'm Narasapu Vishnuvardhan!
 
-### 💻 Aspiring Software Developer | Full Stack Developer | Java & DSA Enthusiast
+### 💻 Aspiring Software Engineer | Full Stack Developer | Java & DSA Enthusiast
 
-🎓 **B.Tech CSE @ SVCE, Tirupati — Class of 2027**
+🎓 **B.Tech in Computer Science and Engineering @ Sri Venkateswara College of Engineering (SVCE, Tirupati)** — *Class of 2027 (CGPA: 8.89/10)*  
+📍 Andhra Pradesh, India
 
-I love turning ideas into functional, user-friendly applications and solving problems through code. I'm passionate about **full-stack development, problem-solving, and building practical solutions** that make everyday tasks easier.
+---
 
-Currently, I'm sharpening my Java and Data Structures & Algorithms skills while building projects that combine modern web technologies with real-world use cases. I believe in learning by building, improving through consistency, and writing code that is clean, maintainable, and useful.
+## 👨‍💻 Bio
 
-- 🚀 Building full-stack applications with **React.js, Node.js, and Express.js**
-- 🧠 Practicing **Java, DSA, and problem-solving**
-- 🤖 Exploring **AI-powered applications and semantic search**
-- 🛠️ Learning by building, debugging, deploying, and improving real projects
-- 🎯 Open to **Software Developer Internships and Entry-Level Opportunities**
-- 📍 Based in India | Always ready to learn something new
+I am a Computer Science & Engineering undergraduate passionate about building scalable full-stack applications, solving complex algorithmic problems, and engineering practical software solutions. Proficient in **Java** with solid foundations in **Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, and Computer Networks**.
+
+I have hands-on experience building full-stack web applications, designing RESTful APIs, integrating databases, and managing end-to-end frontend-backend architecture using **React.js, Node.js, Express.js, and MongoDB** through professional internship and academic projects.
+
+- 🚀 Full-stack developer experienced with the **MERN stack** and **RESTful API design**
+- 🧠 Solid foundations in **Java, DSA, OOP, DBMS, OS, and Computer Networks**
+- 🤖 Exploring **AI integration, Retrieval-Augmented Generation (RAG), and Vector Search (Qdrant)**
+- 💼 Former **Full Stack Developer Intern** at **SmartBridge Educational Services Pvt. Ltd.**
+- 🎯 Actively seeking **Software Development Engineer (SDE) Internships & Entry-Level Roles**
 
 > *"Great software starts with curiosity, grows through consistency, and succeeds through continuous learning."*
 
@@ -21,63 +25,74 @@ Currently, I'm sharpening my Java and Data Structures & Algorithms skills while 
 
 ## 🚀 Featured Projects
 
+### 🎓 PlacementHub — Career Preparation Platform
+A comprehensive full-stack career preparation and placement readiness platform designed to streamline student hiring workflows and off-campus opportunity tracking.
+- Automated off-campus job aggregation from corporate career portals and job archives.
+- Developed robust REST APIs for intelligent job matching, interview experiences, and placement preparation resources.
+- Deployed frontend and backend using **Vercel** and **Render** with **GitHub Actions CI/CD** automation.
+
+**Tech Stack:** `React.js` · `Node.js` · `Express.js` · `MongoDB Atlas` · `REST APIs` · `GitHub Actions` · `Vercel` · `Render`  
+🔗 [🌐 Live Demo](https://frontend-one-olive-36.vercel.app) · [💻 GitHub Repository](https://github.com/narasapuvishnu/Placement_Hub)
+
+---
+
 ### 🤖 ATSense — AI-Powered Resume & Job Matching Platform
+An intelligent resume-job matching platform utilizing semantic AI search to enhance ATS compatibility and candidate hiring success.
+- Implemented **Retrieval-Augmented Generation (RAG)** pipeline integrating **Qdrant vector search** and **Sentence Transformers** embeddings for deep semantic matching between resumes and job descriptions.
+- Built REST APIs for automated resume parsing, ATS score computation, missing keyword detection, and actionable skill-gap identification.
+- Designed an interactive, responsive frontend for seamless resume upload, analysis visualization, and instant feedback.
 
-An intelligent platform that analyzes resumes, evaluates ATS compatibility, identifies missing skills, and matches candidates with relevant job opportunities using semantic search.
+**Tech Stack:** `React.js` · `Node.js` · `Express.js` · `REST APIs` · `RAG` · `Qdrant Cloud` · `Sentence Transformers` · `Python`  
+🔗 [🌐 Live Demo](https://atsense-ai-zlkc.onrender.com) · [💻 GitHub Repository](https://github.com/narasapuvishnu/atsense-ai)
 
-**Tech Stack:** React.js · Node.js · Express.js · REST APIs · RAG · Qdrant Cloud · Sentence Transformers
-
-[🌐 Live Demo](https://atsense-ai-zlkc.onrender.com) · [💻 GitHub Repository](https://github.com/narasapuvishnu/ATSense)
-
-### 💰 Personal Expense Tracker
-
-A responsive expense management application to record transactions, organize custom categories, monitor budgets, and track spending.
-
-**Tech Stack:** React.js · Firebase Authentication · Cloud Firestore · Bootstrap
-
-[🌐 Live Demo](https://personal-expense-tracker-amber.vercel.app) · [💻 GitHub Repository](https://github.com/narasapuvishnu/Personal-Expense-Tracker)
-
-### 🌦️ Weather App
-
-A web application that fetches weather information for searched cities using an external weather API, with responsive design and error handling.
-
-**Tech Stack:** React.js · JavaScript · OpenWeather API · Fetch API · CSS
-
-[🌐 Live Demo](https://weather-app-virid-ten-81.vercel.app) · [💻 GitHub Repository](https://github.com/narasapuvishnu/Weather-app)
+---
 
 ### 📚 Book Store Management System
+A full-stack e-commerce book catalog and order fulfillment management platform developed during internship at SmartBridge.
+- Engineered RESTful API endpoints for book catalog management, search, filtering, and CRUD operations.
+- Implemented MongoDB data operations with dynamic real-time inventory tracking, customer orders workflow, and merchant fulfillment.
+- Built a modern, dark neon aurora glassmorphism UI with shopping cart, reviews, rating calculations, and user/seller authentication.
 
-A team-developed full-stack application for managing book records through CRUD operations and REST APIs, built during my virtual internship.
+**Tech Stack:** `MongoDB Atlas` · `Express.js` · `React.js` · `Node.js` · `REST APIs` · `JWT` · `Multer`  
+🔗 [🌐 Live Demo](https://book-store-management-o2k9.onrender.com) · [💻 GitHub Repository](https://github.com/narasapuvishnu/Book_Store_Management)
 
-**Tech Stack:** MongoDB · Express.js · React.js · Node.js
+---
 
-[🌐 Live Demo](https://book-store-management-o2k9.onrender.com) · [💻 GitHub Repository](https://github.com/narasapuvishnu/Book_Store_Management)
+### 💰 Personal Expense Tracker
+A responsive financial management web application enabling users to track expenses, manage budgets, and visualize personal finances.
+- Integrated **Firebase Authentication** for secure user login, registration, and persistent user sessions.
+- Implemented real-time expense CRUD operations and synchronization using **Cloud Firestore**.
+- Designed dynamic category-wise expenditure tracking and analytics to empower smarter spending decisions.
+
+**Tech Stack:** `React.js` · `Firebase Auth` · `Cloud Firestore` · `Bootstrap` · `CSS3`  
+🔗 [🌐 Live Demo](https://personal-expense-tracker-amber.vercel.app) · [💻 GitHub Repository](https://github.com/narasapuvishnu/Personal-Expense-Tracker)
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### 👨‍💻 Languages
+### 👨‍💻 Languages & Core CS
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-blue?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-Object--Oriented%20Programming-orange?style=for-the-badge)
 
-### 🎨 Frontend
+### 🎨 Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### ⚙️ Backend & Database
+### ⚙️ Backend & Databases
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=rest&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🔧 Developer Tools
+### 🔧 Tools, Cloud & DevOps
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -88,11 +103,11 @@ A team-developed full-stack application for managing book records through CRUD o
 
 ## 🧠 What I'm Working On
 
-- 📌 Improving problem-solving skills through Java and DSA.
-- 🌐 Building responsive web applications and REST APIs.
-- 🤖 Exploring AI, retrieval-augmented generation (RAG), and semantic matching.
-- 📚 Strengthening core CS fundamentals: OOP, DBMS, Operating Systems, and Computer Networks.
-- 🚀 Developing projects that demonstrate practical software engineering skills.
+- 📌 **Java & DSA Practice**: Consistently solving algorithmic problems on LeetCode and HackerRank to sharpen data structures and algorithmic thinking.
+- 🚀 **Full-Stack Engineering**: Developing production-ready MERN stack applications with clean architecture and scalable databases.
+- 🤖 **AI & Semantic Search**: Building intelligent solutions leveraging RAG pipelines, vector databases (Qdrant), and transformer embeddings.
+- 📚 **Core CS Fundamentals**: Reinforcing Operating Systems, DBMS (SQL & NoSQL), and Computer Networks principles.
+- 🎯 **Career Opportunities**: Preparing for Software Developer Internships and full-time entry-level engineering roles.
 
 ---
 
@@ -112,11 +127,14 @@ A team-developed full-stack application for managing book records through CRUD o
 ## 🌐 Let's Connect!
 
 <p align="left">
-  <a href="https://github.com/narasapuvishnu">
+  <a href="https://www.linkedin.com/in/narasapuvishnuvardhan" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/narasapuvishnu" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/narasapuvishnuvardhan">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://portfolio-ashen-sigma-s455bsbst3.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:nagarjunavishnu16@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
