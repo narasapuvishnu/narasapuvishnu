@@ -194,15 +194,19 @@ Percentage: **91.12%**
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
-- [GitHub Profile & Contributions](https://github.com/narasapuvishnu)
-- [Public Repositories](https://github.com/narasapuvishnu?tab=repositories)
-- [Project Portfolio](https://digital-profile-rho.vercel.app/)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=narasapuvishnu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+</p>
 
-**Primary Programming Languages:** Java, JavaScript, Python, C and SQL.
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=narasapuvishnu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-**Development Focus:** Full Stack Engineering, REST APIs, AI Integration, Semantic Search and CI/CD.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=narasapuvishnu&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
 ---
 
