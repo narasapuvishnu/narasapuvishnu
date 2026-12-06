@@ -8,7 +8,7 @@
 💼 Open to Software Engineering Internships & 2027 Graduate Opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narasapuvishnuvardhan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=react&logoColor=white)](https://portfolio-ashen-sigma-s455bsbst3.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=react&logoColor=white)](https://digital-profile-rho.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nagarjunavishnu16@gmail.com)
 
 ---
