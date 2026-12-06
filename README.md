@@ -39,7 +39,7 @@ A full-stack career preparation platform designed for centralized job discovery,
 
 **Tech Stack:** `React.js` · `Node.js` · `Express.js` · `MongoDB Atlas` · `REST APIs` · `GitHub Actions` · `Vercel` · `Render`
 
-🔗 [🌐 Live Demo](https://frontend-one-olive-36.vercel.app) | [💻 Source Code](https://github.com/narasapuvishnu/Placement_Hub)
+🔗 [🌐 Live Demo](https://placement-hub-kappa-three.vercel.app/) | [💻 Source Code](https://github.com/narasapuvishnu/Placement_Hub)
 
 ---
 
