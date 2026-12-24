@@ -190,9 +190,9 @@ I build practical full-stack applications, integrate AI into real-world workflow
 
 ## 🏆 Certifications
 
+- SmartBridge — Full Stack Development (MERN Stack) Internship Certification
 - HackerRank — SQL (Intermediate)
 - Generative AI Certification
-
 ---
 
 ## 🌱 Currently Learning
